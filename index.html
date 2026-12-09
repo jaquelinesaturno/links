@@ -1135,6 +1135,13 @@ body{padding-top:0}
 .topo-bolas{position:absolute;z-index:3;top:32px;left:calc((100% - 100vw) / 2 + 54px);height:150px;width:auto;pointer-events:none}
 @media (max-width:959px){ .topo-bolas{left:auto;right:16px;top:28px;height:110px} }
 @media (max-width:959px){ .natal-arranjo{height:27px;top:22px} }
+/* luzinhas quentes piscando dentro do arranjo */
+.natal-arranjo::before,.natal-arranjo::after{content:"";position:absolute;inset:0;pointer-events:none;background-repeat:repeat-x;background-size:140px 100%;background-position:center top;animation:natal-pisca 1.5s ease-in-out infinite alternate}
+.natal-arranjo::before{background-image:radial-gradient(circle at 10px 52%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px),radial-gradient(circle at 44px 30%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px),radial-gradient(circle at 78px 62%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px),radial-gradient(circle at 112px 38%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px)}
+.natal-arranjo::after{background-image:radial-gradient(circle at 27px 40%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px),radial-gradient(circle at 61px 66%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px),radial-gradient(circle at 95px 34%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px),radial-gradient(circle at 128px 58%,#fffbe0 0 1.4px,#ffd35a 2.2px,rgba(255,196,64,.55) 3.6px,rgba(255,180,40,0) 7px);animation-delay:-.75s}
+@keyframes natal-pisca{0%{opacity:.15}100%{opacity:1}}
+@media (max-width:959px){ .natal-arranjo::before,.natal-arranjo::after{background-size:110px 100%} }
+@media (prefers-reduced-motion:reduce){ .natal-arranjo::before,.natal-arranjo::after{animation:none;opacity:.85} }
 @media (min-width:960px){ .capa-infantil .capa-foto > img.capa-noel{display:block;position:absolute;z-index:1;top:auto;right:auto;left:max(12px,calc((100vw - var(--max)) / 2 - 150px));bottom:24px;height:clamp(170px,14.5vw,215px);width:auto;aspect-ratio:auto;transform:none;-webkit-mask-image:none;mask-image:none;pointer-events:none} }
 .promo-natal{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 20px 26px}
 .promo-natal-img{display:block;width:min(250px,72%);height:auto;filter:drop-shadow(0 10px 16px rgba(90,0,30,.3))}
@@ -1142,7 +1149,6 @@ body{padding-top:0}
 @media (min-width:960px){ .promo-natal-img{width:min(280px,80%)} .promo-natal-texto{font-size:30px} }
 /* Papai Noel espiando: a borda reta do corpo fica rente à borda direita da caixinha, e as luvas seguram a caixinha */
 .info-noel{position:absolute;z-index:3;pointer-events:none;height:130px;width:auto;top:4px;left:calc(100% - var(--gutter) - 60px - 10px)}
-@media (max-width:959px){ .info-noel{left:auto;right:calc(100% - var(--gutter) - 60px - 10px);transform:scaleX(-1)} }
 @media (min-width:960px){ .info-noel{display:none} }
 @media (min-width:1280px){ .info-noel{display:block;height:210px;top:70px;left:calc(100% - var(--gutter) - 16px)} }
 /* fita de Natal: a faixa repete de ponta a ponta e o laço fica no meio, com a fita dele alinhada à faixa */
@@ -1235,7 +1241,7 @@ body{padding-top:0}
     <div class="capa-foto">
       <span class="capa-arco" aria-hidden="true"></span>
       <!-- NATAL: Papai Noel atrás da nuvem, no canto do arco-íris -->
-      <img class="capa-noel" src="fotos/natal-papai-noel.png" alt="" aria-hidden="true" width="506" height="560">
+      <img class="capa-noel" src="fotos/natal-presentes.png" alt="" aria-hidden="true" width="453" height="440">
       <img src="fotos/capa-criancas-horizontal.jpg" alt="Crianças sorrindo e brincando com roupas da Pequenos Aprendizes" width="1600" height="901" fetchpriority="high">
       <!-- aviãozinho recortado da própria foto, no mesmo lugar, por cima da nuvem -->
       <div class="capa-aviao-caixa" aria-hidden="true"><div class="capa-aviao-quadro"><img class="capa-aviao" src="fotos/capa-aviao.png?v=3" alt=""></div></div>
