@@ -1129,6 +1129,13 @@ body{padding-top:0}
   *{transition:none!important;animation:none!important}
   .revela{opacity:1;transform:none}
 }
+/* NATAL: arranjo de ponta a ponta embaixo do menu fixo e Papai Noel no canto esquerdo da capa (tirar depois das festas) */
+.topo::after{content:"";position:absolute;z-index:-1;left:50%;top:calc(100% - 6px);width:100vw;height:26px;transform:translateX(-50%);background:url(fotos/natal-arranjo.png) repeat-x center top/auto 100%;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(17,17,17,.18))}
+.capa-noel{display:none}
+.topo-bolas{position:absolute;z-index:-2;top:calc(100% + 2px);left:40px;height:150px;width:auto;pointer-events:none}
+@media (max-width:959px){ .topo-bolas{left:auto;right:8px;height:92px} }
+@media (max-width:959px){ .topo::after{height:20px;top:calc(100% - 4px)} }
+@media (min-width:960px){ .capa-infantil .capa-foto > img.capa-noel{display:block;position:absolute;z-index:1;top:auto;right:auto;left:max(12px,calc((100vw - var(--max)) / 2 - 150px));bottom:24px;height:clamp(170px,14.5vw,215px);width:auto;aspect-ratio:auto;transform:none;-webkit-mask-image:none;mask-image:none;pointer-events:none} }
 </style>
 </head>
 <body>
@@ -1163,6 +1170,8 @@ body{padding-top:0}
 </div>
 <!-- ================= TOPO ================= -->
 <header class="topo" id="inicio">
+  <!-- NATAL: bolinhas penduradas no arranjo (no celular ficam no canto direito) -->
+  <img class="topo-bolas" src="fotos/natal-bolas.png" alt="" aria-hidden="true" width="201" height="360">
   <a href="#comeco" class="logo" aria-label="Pequenos Aprendizes, início">
     <img class="logo-bonecos" src="fotos/bonequinhos.png" alt="" width="256" height="256">
     <img class="logo-nome" src="fotos/nome-pequenos-aprendizes.png" alt="Pequenos Aprendizes" width="480" height="175">
@@ -1204,6 +1213,8 @@ body{padding-top:0}
     <!-- FOTO DA CAPA: ocupa a capa toda; as nuvens brancas fecham o fim da capa -->
     <div class="capa-foto">
       <span class="capa-arco" aria-hidden="true"></span>
+      <!-- NATAL: Papai Noel atrás da nuvem, no canto do arco-íris -->
+      <img class="capa-noel" src="fotos/natal-papai-noel.png" alt="" aria-hidden="true" width="506" height="560">
       <img src="fotos/capa-criancas-horizontal.jpg" alt="Crianças sorrindo e brincando com roupas da Pequenos Aprendizes" width="1600" height="901" fetchpriority="high">
       <!-- aviãozinho recortado da própria foto, no mesmo lugar, por cima da nuvem -->
       <div class="capa-aviao-caixa" aria-hidden="true"><div class="capa-aviao-quadro"><img class="capa-aviao" src="fotos/capa-aviao.png?v=3" alt=""></div></div>
