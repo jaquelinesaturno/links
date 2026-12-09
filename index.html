@@ -1144,6 +1144,10 @@ body{padding-top:0}
 .info-noel{position:absolute;z-index:3;pointer-events:none;height:130px;width:auto;top:4px;left:calc(100% - var(--gutter) - 60px - 10px)}
 @media (min-width:960px){ .info-noel{display:none} }
 @media (min-width:1280px){ .info-noel{display:block;height:210px;top:70px;left:calc(100% - var(--gutter) - 16px)} }
+/* fita de Natal: a faixa repete de ponta a ponta e o laço fica no meio, com a fita dele alinhada à faixa */
+.natal-fita{position:absolute;z-index:2;left:50%;top:var(--rosa-comeca);width:100vw;height:26px;transform:translate(-50%,-50%);background:url(fotos/natal-fita.png) repeat-x left center/auto 100%;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(120,0,30,.22))}
+.natal-fita img{position:absolute;left:50%;top:calc(50% - 37px);width:122px;height:86px;transform:translateX(-50%)}
+@media (max-width:959px){ .natal-fita{z-index:0;height:20px} .natal-fita img{top:calc(50% - 27px);width:90px;height:63px} }
 </style>
 </head>
 <body>
@@ -1314,6 +1318,8 @@ body{padding-top:0}
   <!-- ================= GRUPO VIP DO WHATSAPP (faixa azul com foto, título grande e botão) ================= -->
   <!-- botão "Eu quero" abre o convite do grupo VIP no WhatsApp -->
   <section class="miolo revela vip-faixa" id="grupo-vip">
+    <!-- NATAL: fita vermelha de ponta a ponta em cima da linha onde começa o rosa, com o laço no meio -->
+    <div class="natal-fita" aria-hidden="true"><img src="fotos/natal-laco.png" alt="" width="122" height="86" loading="lazy"></div>
     <!-- fundo rosa de ponta a ponta com enfeites infantis (só decoração) -->
     <div class="vip-enfeites" aria-hidden="true">
     </div>
