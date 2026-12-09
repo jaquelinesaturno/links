@@ -1156,6 +1156,10 @@ body{padding-top:0}
 .natal-gorro{position:absolute;z-index:3;top:-48px;right:-26px;width:118px;height:auto;transform:rotate(-12deg);pointer-events:none}
 .gorro-pc{display:none}
 @media (min-width:960px){ .gorro-pc{display:block;top:-64px;right:-34px;width:156px} .gorro-cel{display:none} }
+.risco-onda.risco-natal{height:auto;display:flex;justify-content:center;padding:14px 0}
+.risco-onda.risco-natal::after{display:none}
+.risco-natal img{position:relative;display:block;width:min(320px,82%);height:auto}
+@media (min-width:960px){ .risco-onda.risco-natal{padding:18px 0} .risco-natal img{width:420px} }
 </style>
 </head>
 <body>
@@ -1408,7 +1412,8 @@ body{padding-top:0}
   </section>
 
   <!-- espaço branco com um risco ondulado rosa entre "O que vendemos" e "Nossa história" -->
-  <div class="risco-onda" aria-hidden="true"></div>
+  <!-- NATAL: no lugar do risco rosa em onda entra o arranjo com laço (para voltar o risco, tire a classe risco-natal e a imagem) -->
+  <div class="risco-onda risco-natal" aria-hidden="true"><img src="fotos/natal-ramo.png" alt="" width="640" height="212" loading="lazy"></div>
 
   <!-- ================= SOBRE MIM: de canto a canto, título de um lado e a história do outro (sem foto) ================= -->
   <section class="miolo revela" id="historia" aria-label="Nossa história">
