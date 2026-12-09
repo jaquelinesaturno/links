@@ -1147,7 +1147,10 @@ body{padding-top:0}
 /* fita de Natal: a faixa repete de ponta a ponta e o laço fica no meio, com a fita dele alinhada à faixa */
 .natal-fita{position:absolute;z-index:2;left:50%;top:var(--rosa-comeca);width:100vw;height:26px;transform:translate(-50%,-50%);background:url(fotos/natal-fita.png) repeat-x left center/auto 100%;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(120,0,30,.22))}
 .natal-fita img{position:absolute;left:50%;top:calc(50% - 37px);width:122px;height:86px;transform:translateX(-50%)}
-@media (max-width:959px){ .natal-fita{z-index:0;height:20px} .natal-fita img{top:calc(50% - 27px);width:90px;height:63px} }
+@media (max-width:959px){ .natal-fita{height:20px} .natal-fita img{top:calc(50% - 27px);width:90px;height:63px} }
+/* os quadros descem para começar logo abaixo do laço */
+@media (min-width:960px){ .vip-faixa .vip-linha{margin-top:85px} }
+@media (max-width:959px){ .vip-faixa .vip-linha .grupo-vip{margin-top:76px} }
 </style>
 </head>
 <body>
