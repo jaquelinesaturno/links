@@ -1151,11 +1151,6 @@ body{padding-top:0}
 /* os quadros descem para começar logo abaixo do laço */
 @media (min-width:960px){ .vip-faixa .vip-linha{margin-top:85px} .vip-faixa .vip-linha .grupo-vip{row-gap:18px;padding-top:70px} .vip-faixa .vip-linha .grupo-texto{margin:0;align-self:end;justify-self:center} .vip-faixa .vip-linha .grupo-btn{align-self:start;justify-self:center} }
 @media (max-width:959px){ .vip-faixa .vip-linha .grupo-vip{margin-top:123px} }
-/* gorro de Papai Noel vestido no canto de cima, à direita, do quadro: a aba fica reta em cima da borda e a ponta cai pelo lado */
-.contato-quadro{position:relative}
-.natal-gorro{position:absolute;z-index:3;top:-63px;right:-19px;width:104px;height:auto;transform:rotate(-24deg);pointer-events:none}
-.gorro-pc{display:none}
-@media (min-width:960px){ .gorro-pc{display:block;top:-96px;right:-30px;width:156px} .gorro-cel{display:none} }
 .risco-onda.risco-natal{height:auto;display:flex;justify-content:center;padding:14px 0}
 .risco-onda.risco-natal::after{display:none}
 .risco-natal img{position:relative;display:block;width:min(320px,82%);height:auto}
@@ -1489,8 +1484,6 @@ body{padding-top:0}
   <div class="contato-quadros">
     <!-- quadro 1: a loja e o mapa -->
     <div class="contato-quadro">
-      <!-- NATAL: gorro de Papai Noel no canto do quadro (no celular fica neste; no computador, no "Vamos conversar") -->
-      <img class="natal-gorro gorro-cel" src="fotos/natal-gorro.png" alt="" aria-hidden="true" width="308" height="300" loading="lazy">
       <span class="contato-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span>
       <h2>Nossa loja</h2>
       <p>R. Cunha Moreira, 53, Centro, Itanhaém/SP<br>Segunda a sábado, das 9h às 19h</p>
@@ -1501,7 +1494,6 @@ body{padding-top:0}
     </div>
     <!-- quadro 2: contatos -->
     <div class="contato-quadro">
-      <img class="natal-gorro gorro-pc" src="fotos/natal-gorro.png" alt="" aria-hidden="true" width="308" height="300" loading="lazy">
       <span class="contato-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4c4.7 0 8.5 3.2 8.5 7.2s-3.8 7.2-8.5 7.2c-1 0-2-.1-2.9-.4L5 20l1-3.6c-1.5-1.3-2.5-3.1-2.5-5.2C3.5 7.2 7.3 4 12 4z"/></svg></span>
       <h2>Vamos conversar?</h2>
       <p>Chame a gente pelo canal que preferir.</p>
