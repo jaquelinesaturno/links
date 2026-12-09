@@ -1145,12 +1145,12 @@ body{padding-top:0}
 @media (min-width:960px){ .info-noel{display:none} }
 @media (min-width:1280px){ .info-noel{display:block;height:210px;top:70px;left:calc(100% - var(--gutter) - 16px)} }
 /* fita de Natal: a faixa repete de ponta a ponta e o laço fica no meio, com a fita dele alinhada à faixa */
-.natal-fita{position:absolute;z-index:2;left:50%;top:var(--rosa-comeca);width:100vw;height:26px;transform:translate(-50%,-50%);background:url(fotos/natal-fita.png) repeat-x left center/auto 100%;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(120,0,30,.22))}
+.natal-fita{position:absolute;z-index:2;left:50%;top:var(--rosa-comeca);width:100vw;height:26px;transform:translate(-50%,-50%);background:url(fotos/natal-fita.png?v=2) repeat-x left center/auto 100%;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(120,0,30,.22))}
 .natal-fita img{position:absolute;left:50%;top:calc(50% - 37px);width:122px;height:86px;transform:translateX(-50%)}
 @media (max-width:959px){ .natal-fita{height:20px} .natal-fita img{top:calc(50% - 27px);width:90px;height:63px} }
 /* os quadros descem para começar logo abaixo do laço */
 @media (min-width:960px){ .vip-faixa .vip-linha{margin-top:85px} }
-@media (max-width:959px){ .vip-faixa .vip-linha .grupo-vip{margin-top:76px} }
+@media (max-width:959px){ .vip-faixa .vip-linha .grupo-vip{margin-top:123px} }
 </style>
 </head>
 <body>
@@ -1322,7 +1322,7 @@ body{padding-top:0}
   <!-- botão "Eu quero" abre o convite do grupo VIP no WhatsApp -->
   <section class="miolo revela vip-faixa" id="grupo-vip">
     <!-- NATAL: fita vermelha de ponta a ponta em cima da linha onde começa o rosa, com o laço no meio -->
-    <div class="natal-fita" aria-hidden="true"><img src="fotos/natal-laco.png" alt="" width="122" height="86" loading="lazy"></div>
+    <div class="natal-fita" aria-hidden="true"><img src="fotos/natal-laco.png?v=2" alt="" width="122" height="86" loading="lazy"></div>
     <!-- fundo rosa de ponta a ponta com enfeites infantis (só decoração) -->
     <div class="vip-enfeites" aria-hidden="true">
     </div>
